@@ -8,7 +8,7 @@ plugins {
 android {
     namespace = "com.example.avd_assets"
     compileSdk 35
-    ndkVersion = flutter.ndkVersion
+    ndkVersion = "27.0.12077973"
 
     compileOptions {
         sourceCompatibility JavaVersion.VERSION_17 // ✅ Change to Java 17 if using AGP 8.2+
